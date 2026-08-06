@@ -1,14 +1,25 @@
 class Solution {
     public int maxProduct(int[] nums) {
         
-        Arrays.sort(nums);
+        
         int n = nums.length;
-        int last = nums[n-1] -1;
-        int secondLast = nums[n-2] -1;
+        int prev = nums[0];
+        int curr = nums[1];
 
-        int f = nums[0] -1;
-        int sf = nums[1] -1;
+        for(int i =2 ; i<n ; i++){
+            
+        int cPrev = prev;
+            prev = Math.max(cPrev , nums[i]);
+            if(prev == nums[i]){
 
-        return Math.max((f*sf) , (last * secondLast));
+                curr = Math.max(cPrev , curr);
+            } 
+            else {
+                curr = Math.max(nums[i] , curr);
+            }
+
+        }
+
+        return (prev-1) * (curr-1);
     }
 }
