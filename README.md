@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0169-majority-element) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0014-longest-common-prefix) |
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
 | [1021-remove-outermost-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -91,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0013-roman-to-integer) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
