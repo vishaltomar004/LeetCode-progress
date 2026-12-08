@@ -43,12 +43,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0013-roman-to-integer) |
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
 | [1021-remove-outermost-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -85,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0053-maximum-subarray) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
