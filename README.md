@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0020-valid-parentheses) |
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
 | [1021-remove-outermost-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -63,11 +64,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Divide and Conquer
