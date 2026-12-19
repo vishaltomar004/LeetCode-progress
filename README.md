@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0229-majority-element-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3925-concatenate-array-with-reverse](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
 |  |
 | ------- |
@@ -122,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0207-course-schedule) |
+## Simulation
+|  |
+| ------- |
+| [3925-concatenate-array-with-reverse](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3925-concatenate-array-with-reverse) |
 <!---LeetCode Topics End-->
