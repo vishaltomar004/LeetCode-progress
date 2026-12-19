@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0229-majority-element-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3925-concatenate-array-with-reverse) |
@@ -106,10 +107,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0207-course-schedule) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0207-course-schedule) |
 ## Graph Theory
 |  |
@@ -127,4 +130,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3925-concatenate-array-with-reverse](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3925-concatenate-array-with-reverse) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
