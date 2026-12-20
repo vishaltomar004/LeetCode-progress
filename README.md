@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0200-number-of-islands) |
+| [0219-contains-duplicate-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0229-majority-element-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3925-concatenate-array-with-reverse) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
 ## String
@@ -138,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0200-number-of-islands) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
