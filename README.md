@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0229-majority-element-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3842-toggle-light-bulbs) |
 | [3925-concatenate-array-with-reverse](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
 |  |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
+| [3842-toggle-light-bulbs](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -135,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [3842-toggle-light-bulbs](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3842-toggle-light-bulbs) |
 | [3925-concatenate-array-with-reverse](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3925-concatenate-array-with-reverse) |
 ## Union-Find
 |  |
