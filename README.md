@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
 | [1021-remove-outermost-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3894-traffic-signal-color](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0013-roman-to-integer) |
+| [3894-traffic-signal-color](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3925-concatenate-array-with-reverse) |
 ## Union-Find
 |  |
