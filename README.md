@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/vishaltomar004/LeetCode-progress/tree/master/0389-find-the-difference) |
 | [1021-remove-outermost-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vishaltomar004/LeetCode-progress/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/vishaltomar004/LeetCode-progress/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
